@@ -1,0 +1,6 @@
+node_modules/
+push.ps1
+fixgit.ps1
+*.db
+*.lock
+expenses.db
